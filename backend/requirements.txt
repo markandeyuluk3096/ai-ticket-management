@@ -8,3 +8,5 @@ Pillow>=11,<13
 openai>=1.68,<3
 google-auth>=2.29,<3
 requests>=2.31,<3
+psycopg[binary]>=3.2,<4
+dj-database-url>=2.3,<3

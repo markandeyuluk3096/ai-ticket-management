@@ -37,6 +37,8 @@ CORS_ALLOWED_ORIGINS = [
     if origin.strip()
 ]
 
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
 SECURE_SSL_REDIRECT = (
     os.getenv("DJANGO_SECURE_SSL_REDIRECT", "False").lower() == "true"
 )
